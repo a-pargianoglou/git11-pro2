@@ -17,4 +17,8 @@ public class Main {
         return a - b;
     }
 
+    public static int mul(inta, intb) {
+        return a * b;
+    }
+
 }
