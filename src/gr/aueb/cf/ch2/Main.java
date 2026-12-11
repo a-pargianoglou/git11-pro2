@@ -7,6 +7,8 @@ public class Main {
         int b = 10;
         int sum = 0;
 
+        System.out.println("I am the best Java programmer");
+
     }
 
     public static int add(int a, int b) {
