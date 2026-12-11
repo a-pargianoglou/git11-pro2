@@ -5,7 +5,13 @@ public class Main {
         System.out.println("Hello Coding");
     }
 
+
     public static int sub(int a, int b) {
         return a - b;
+    }
+
+    public static int add(int a, int b) {
+        return a + b;
+
     }
 }
