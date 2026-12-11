@@ -4,6 +4,7 @@ public class Main {
     public static void main(String[] args) {
         //Print
         System.out.println("Hello Coding Factory!");
+        System.out.println("I am the best programmer");
     }
 
 
